@@ -2,7 +2,7 @@
 
 This repository hosts my professional CV and portfolio assets via GitHub Pages.
 
- **Direct CV Link:** [View My CV](https://mattiepattie.github.io/Portfolio/Matt%20Steytler%20CV.pdf)
+ **Direct CV Link:** [View My CV](https://mattiepattie.github.io/Portfolio/)
  **Main Profile:** [Return to GitHub Profile](https://github.com/mattiepattie)
 
 ---
